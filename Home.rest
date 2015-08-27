@@ -1,0 +1,5 @@
+Probando reStructuredText:
+
+.. note:: Esto es una nota.
+
+.. admonition:: Prueba
